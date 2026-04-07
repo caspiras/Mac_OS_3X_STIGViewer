@@ -9,8 +9,6 @@ DISA regularly releases newer versions of STIGs with updated Vulnerability Ident
 
 Without using the newer version of STIGViewer, the updated V-IDs cannot be seen.
 
-Additionally, Security Content Automation Protocols (SCAPs) cannot successfully map to previous or legacy V-IDs without using the most up-to-date STIG Viewer.
-
 While this may be a small or minuscule example, having the most up-to-date STIGViewer is important for overall accuracy and compliance.
 
 ## Solution
