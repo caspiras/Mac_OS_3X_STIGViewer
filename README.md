@@ -28,9 +28,10 @@ Fully functional application supporting creating, importing, exporting, saving, 
 
 ## Installation
 
-1. Download the `STIG Viewer 3.app` from the releases
-2. Move to your Applications folder
-3. On first launch, right-click the app and select "Open" to bypass Gatekeeper
+1. Download `STIG_Viewer_3.7.0-macOS.zip` from the releases
+2. Extract the ZIP file
+3. Move `STIG Viewer 3.app` to your Applications folder
+4. On first launch, right-click the app and select "Open" to bypass Gatekeeper
 
 ## Known Issues & Workaround
 
